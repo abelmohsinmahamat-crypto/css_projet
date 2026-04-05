@@ -1,0 +1,86 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+        <title>projethtml</title>
+        <link rel="stylesheet" href="style/style.css" />
+         <link href="fonts/Roboto/Roboto-VariableFont_wdth,wght.ttf" rel="stylesheet"  />
+</head>
+<body>
+    <header>
+        <nav class="nav">
+            <ul class="aaa">
+                <li><a href="#home">Home</a></li>
+                <li><a href="#about">About</a></li>
+                <li><a href="#work">Work</a></li>
+                <li><a href="#resume">Resume</a></li>
+                <li><a href="#contact">Contact</a></li>
+            </ul>
+
+        </nav>
+    </header>
+    <main class="main">
+        <section id="about">
+            <h2>About</h2>
+            <p>here is an exemple of htmt page, help us to use different tags to see them </p>
+        </section>
+        <section id="work">
+            <h2>Work</h2>
+            <p>I am student in software engeering but in my future i want to work in any company as web developer </p>
+        </section>
+        <section id="resume">
+            <h2>Resume</h2>
+            <p>My Profile</p>
+             <img src="img.JPG" width="320" height="240" alt="exemple">
+           <!--  <p>video prefer est : </p>
+             <video width="320" height="240" controls>
+                <source src="video.mp4">
+             </video>
+            -->
+             <table  border="2" class="table">
+                <tr>
+                    <th>Nom</th>
+                    <th>Prenom</th>
+                    <th>Date de naissance</th>
+                </tr>
+                <tr>
+                    <th>ABDELMOHSIN</th>
+                    <th>MAHAMAT AHMAT</th>
+                    <th>01/03/1994</th>
+                </tr>
+             </table>
+        </section>
+        <section id="contact">
+            <form class="form">
+                <h2>Contactez-nous</h2>
+                <div>
+                    <label for="nom">Nom :</label>
+                    <input type="text" id="nom" name="user_name" placeholder="Votre nom" required>
+                </div>
+                <div>
+                    <label for="courriel">E-mail</label>
+                    <input type="email" id="courriel" name="user_email" placeholder="votre@gmail.com" required >
+                </div>
+                <div>
+                    <label for="Suijet">Suijet :</label>
+                    <input type="text" id="sujet" name="user_subject" placeholder="Objet de votre message">
+                </div>
+                <div>
+                    <label for="message">Message :</label>
+                    <textarea id="message" name="user_message" rows="5" placeholder="votre message..." required></textarea>
+                </div>
+                <div class="button">
+                    <button type="submit">Envoyer le message</button>
+                </div>
+            </form>
+        </section>
+    </main>
+    <footer class="footer">
+        <p>&Copy 2026 MonApplication. tous droit reservés.</p>
+            <a href="/contact">Contact</a>
+            <a href="/plan">plan du site</a>
+        
+    </footer>
+</body>
+</html>
